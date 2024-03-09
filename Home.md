@@ -13,12 +13,14 @@ Arnau Pascual Delgado
 - Code
 - Management
 - QA
+
 [Arnau github](https://github.com/Pascra)
 
 Roger Miralles Pellicero
 - Design
 - Management
 - Art
+
 [Roger github](https://github.com/Roster247)
 
 ## Index
