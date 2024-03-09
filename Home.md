@@ -11,4 +11,5 @@ es un juego de arcade en el que los jugadores controlan a un personaje amarillo 
 
 ## Index
 - [General Analysis](https://github.com/Pascra/Game-Analysis-Pac-Man/wiki/General-analysis)
+- Design
 
