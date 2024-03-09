@@ -28,4 +28,5 @@ Roger Miralles Pellicero
 - [Design](https://github.com/Pascra/Game-Analysis-Pac-Man/wiki/Design)
 - [UI](https://github.com/Pascra/Game-Analysis-Pac-Man/wiki/UI)
 - [Audio](https://github.com/Pascra/Game-Analysis-Pac-Man/wiki/Audio)
+- [Art](https://github.com/Pascra/Game-Analysis-Pac-Man/wiki/Art)
 
