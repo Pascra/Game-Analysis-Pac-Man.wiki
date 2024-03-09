@@ -30,5 +30,6 @@ Enemy behavior in the second level becomes slightly more aggressive, with the gh
 Overall, the second level of Pac-Man represents a natural progression in difficulty from the first level, building upon established mechanics while introducing new elements to keep players engaged and challenged. It serves as a testament to the game's thoughtful design and enduring appeal.
 
 ### Gameplay:
+Pac-Man's gameplay is easy to learn but difficult to master. Players control Pac-Man as he navigates through the maze, eating pellets and avoiding ghosts. Power pellets allow Pac-Man to temporarily turn the tables on the ghosts, allowing him to eat them for extra points.
 
 
