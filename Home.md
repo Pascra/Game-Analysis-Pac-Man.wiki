@@ -10,6 +10,7 @@ It's an arcade game where players control a yellow character named Pac-Man. The 
 
 ## Team Members
 [Arnau Pascual Delgado](https://github.com/Pascra)
+
 [Roger Miralles Pellicero](https://github.com/Roster247)
 
 
