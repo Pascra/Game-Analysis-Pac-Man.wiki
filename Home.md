@@ -8,6 +8,11 @@ It's an arcade game where players control a yellow character named Pac-Man. The 
 
 ![Sin título (1)](https://github.com/Pascra/Game-Analysis-Pac-Man/assets/160216424/97f5f264-2e8a-4914-b2f5-f7a4da667a82)
 
+## Team Members
+[github account](https://github.com/Pascra)
+[github account](https://github.com/Roster247)
+
+
 ## Index
 - [General Analysis](https://github.com/Pascra/Game-Analysis-Pac-Man/wiki/General-analysis)
 - [Design](https://github.com/Pascra/Game-Analysis-Pac-Man/wiki/Design)
