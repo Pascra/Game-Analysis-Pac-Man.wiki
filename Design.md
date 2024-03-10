@@ -61,11 +61,11 @@ Overall, the levels in Pac-Man are meticulously designed to offer a balance of c
 ## Gameplay:
 In Pac-Man, players navigate through maze-like levels, consuming pellets while avoiding ghosts. As the game progresses, levels become increasingly complex, with more aggressive ghost behavior and challenging maze layouts. Players must strategically use power pellets to turn the tables on ghosts and earn bonus points by consuming fruit. The goal is to clear each level by eating all the pellets while maximizing points and avoiding capture by the ghosts. Bonus rounds offer additional challenges and opportunities for high scores. With endless gameplay and progressively increasing difficulty, Pac-Man provides an engaging and timeless gaming experience.
 
-# Mechanics:
-## Difficulty:
+ ## Mechanics:
+###  Difficulty:
 As players progress through Pac-Man, it can initially make the game feel manageable, especially for experienced gamers. However, as the levels become more challenging, effective concentration becomes crucial. The increasing difficulty, combined with the need for coordinated strategy, can make completing levels significantly harder. This dynamic adds depth to the gameplay experience, requiring players to adapt to overcome obstacles and achieve success in the later stages of the game.
 
-## Movement:
+###  Movement:
 In Pac-Man, the gameplay is characterized by static maze-like levels where the map doesn't move. Players control Pac-Man, guiding him through the maze to collect pellets and avoid ghosts. Pac-Man's movement is controlled using directional inputs, typically through a joystick or arrow keys. The player can move Pac-Man in four directions: up, down, left, and right.
 Pac-Man's movement mechanics are simple yet precise, allowing players to navigate through the maze with ease. 
 
@@ -73,20 +73,20 @@ Conversely, the movement of the ghosts is governed by a set of predetermined AI 
 
 The ghosts' movement mechanics add an element of unpredictability to the game, requiring players to anticipate their actions and adjust their strategies accordingly. This interaction between Pac-Man and the ghosts creates dynamic and engaging gameplay experiences, ensuring that each playthrough is both challenging and rewarding.
 
-## Lives:
+ ### Lives:
 In Pac-Man, respawns occur when Pac-Man loses a life after being caught by a ghost. When Pac-Man loses a life, he respawns at a predetermined location in the maze, typically at the starting point. Players start the game with a set number of lives, typically three, represented by icons at the bottom of the screen. Each time Pac-Man loses a life, one of these icons is lost.
 
 The game ends when Pac-Man loses all of his lives. However, players have the opportunity to earn extra lives by accumulating points throughout the game. For example, reaching certain point thresholds or consuming special items like fruit can grant additional lives.
 
 Respawns and lives add a layer of challenge and consequence to the gameplay, encouraging players to carefully strategize and avoid encounters with ghosts. Additionally, the limited number of lives adds tension and excitement to each playthrough, as players strive to achieve the highest score possible while navigating through increasingly difficult levels.
 
-## Power-ups:
+###  Power-ups:
 In Pac-Man, power-ups, known as power pellets or energizers, grant Pac-Man temporary invincibility and the ability to turn the tables on ghosts. When Pac-Man consumes a power pellet, the ghosts turn blue and become vulnerable and edible for precisely 10 seconds . During this time, Pac-Man can consume the ghosts for extra points. Power pellets are strategically placed throughout the maze, typically in corners or central locations, offering players opportunities to gain an advantage and overcome challenging situations.
 
-## Points:
+### Points:
 In Pac-Man, scoring points is central to gameplay. Players earn points by consuming pellets, eating fruit, and consuming vulnerable ghosts after eating power pellets. Each regular pellet is worth 10 points, while fruit varies in point value. Eating ghosts awards increasing points: 200 for the first, 400 for the second, 800 for the third, and 1600 for the fourth. Accumulating points is essential for achieving high scores and advancing through the game's levels. The score is displayed prominently on the screen, providing players with a constant measure of their progress and performance.
 
-## Controls:
+ ### Controls:
 In Pac-Man, players control the titular character using directional inputs. Typically, these inputs are provided through a joystick or arrow keys on the game controller or keyboard. Players can move Pac-Man in four directions: up, down, left, and right. The controls are simple yet responsive, allowing players to navigate Pac-Man through the maze with precision. Mastering the controls is essential for evading ghosts, collecting pellets, and maximizing points as players strive to clear each level and achieve high scores.
 
 
