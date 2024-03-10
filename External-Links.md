@@ -45,7 +45,31 @@ Links used to gather information for the wiki.
 
 [https://www.youtube.com/watch?v=iAuPQu5TP_g](https://www.youtube.com/watch?v=iAuPQu5TP_g)
 
+[https://es.wikiversity.org/wiki/Diseño_de_videojuegos/Análisis_de_Pac-Man](https://es.wikiversity.org/wiki/Diseño_de_videojuegos/Análisis_de_Pac-Man)
+
+[https://gaia.fdi.ucm.es/research/mspacman/files/tutorial.pdf](https://gaia.fdi.ucm.es/research/mspacman/files/tutorial.pdf)
+
 ## UI:
+For UI we also used pages mentioned before.
+
+## Audio:
+[https://www.sounds-resource.com/arcade/pacman/sound/10603/](https://www.sounds-resource.com/arcade/pacman/sound/10603/)
+
+[https://www.voicy.network/es/search/pac-man-sound-effects](https://www.voicy.network/es/search/pac-man-sound-effects)
+
+[https://gamerant.com/pac-man-bandai-namco-iconic-sound-design-arcade-flow-legacy/](https://gamerant.com/pac-man-bandai-namco-iconic-sound-design-arcade-flow-legacy/)
+
+## Art:
+We have researched about the covers of pac-man.
+
+[https://www.nintendo.co.jp/clv/manuals/en/pdf/CLV-P-NABME.pdf](https://www.nintendo.co.jp/clv/manuals/en/pdf/CLV-P-NABME.pdf)
+
+[https://www.youtube.com/watch?v=t4sW-MQrH3I](https://www.youtube.com/watch?v=t4sW-MQrH3I)
+
+[https://pacman.fandom.com/es/wiki/Lista_de_cameos_y_referencias_de_Pac-Man](https://pacman.fandom.com/es/wiki/Lista_de_cameos_y_referencias_de_Pac-Man)
+
+
+
 
 
 
