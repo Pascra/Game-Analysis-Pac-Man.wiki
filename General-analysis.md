@@ -12,7 +12,10 @@ Its inception in 1980 set the standard for maze-based gaming, inspiring a pletho
 
 "Dig Dug," released by Namco in 1982, is an arcade action game where players control Dig Dug, a miner armed with a pump, as he digs underground tunnels to eliminate enemies. Similar to Pac-Man's maze-based gameplay, players navigate through underground levels, digging through dirt to create pathways while avoiding or defeating enemies. The objective is to eliminate all enemies on each level by either dropping rocks on them or inflating them with Dig Dug's pump until they burst. The game's blend of strategic digging, enemy evasion, and arcade-style action make it reminiscent of Pac-Man's gameplay mechanics, providing players with a challenging and entertaining experience.
 
-
-
-Market:
+## Market:
 Pac-Man achieved unparalleled success in the gaming industry, becoming a global phenomenon upon its release in 1980. It set Guinness World Records for best-selling arcade game, with over 293,000 units sold by 1987. Pac-Man's cultural impact transcended gaming, leading to merchandise, TV shows, and music hits like "Pac-Man Fever." Its iconic status solidified its position as one of the most influential and enduring games in history.
+
+## Technical profile:
+Pac-Man, released in 1980, was a pioneering arcade game that captivated audiences with its simple yet addictive gameplay and colorful visuals. From a technical standpoint, Pac-Man operated on hardware typical of its era, featuring custom-made circuit boards designed to run the game smoothly. While specifics regarding the technical profile may vary slightly depending on the arcade cabinet version, the following provides a general overview of Pac-Man's technical specifications:
+
+
