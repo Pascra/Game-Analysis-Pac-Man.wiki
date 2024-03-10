@@ -58,9 +58,9 @@
 them on reaching a new high score.
 
 ### Pac-Man Movement:
-    - Moment: Continuous while Pac-Man is moving through the maze.
-    - Description: Pac-Man emits a distinctive sound effect as he moves, which varies in pitch and intensity based on his speed and direction.
-    - The sound of Pac-Man's movement serves as a constant audio cue for players, providing feedback on their control inputs and Pac-Man's position within the maze.
+- Moment: Continuous while Pac-Man is moving through the maze.
+- Description: Pac-Man emits a distinctive sound effect as he moves, which varies in pitch and intensity based on his speed and direction.
+- The sound of Pac-Man's movement serves as a constant audio cue for players, providing feedback on their control inputs and Pac-Man's position within the maze.
 - The sound effect may change subtly as Pac-Man accelerates, decelerates, or changes direction, helping players to gauge their movements and adjust their strategies accordingly.
 - Pac-Man's movement sound adds to the immersive quality of the gameplay experience, enhancing the sense of engagement and interaction with the game world.
 
