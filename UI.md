@@ -15,7 +15,7 @@
    - After starting the game from the main menu, players enter the gameplay mode and control Pac-Man through the maze.
    - During gameplay, players navigate the maze, collect pellets, eat fruit, avoid ghosts, and aim to achieve the highest score possible.
 
-4. ## Game Over Screen:
+ ## Game Over Screen:
    - If Pac-Man loses all of his lives during gameplay, players encounter a "Game Over" screen.
    - Options on the "Game Over" screen typically include the choice to continue playing or return to the main menu.
 
