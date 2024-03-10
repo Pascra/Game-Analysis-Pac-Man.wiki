@@ -1,4 +1,4 @@
-# Art:
+
 Pac-Man's mood is characterized by a blend of nostalgia, excitement, and whimsy. The game's vibrant colors, catchy music, and simple yet addictive gameplay evoke feelings of joy and anticipation. Players experience a sense of challenge and accomplishment as they navigate Pac-Man through the maze, dodging ghosts and collecting pellets. The game's timeless appeal and universal charm create an atmosphere of lighthearted fun and entertainment, making it enjoyable for players of all ages.
 Pac-Man often features colorful and imaginative depictions of the game's iconic characters and environments. Artists explore various interpretations of Pac-Man, the ghosts, and the maze, experimenting with different styles and visual motifs. Concept art may showcase early sketches, designs, and iterations of the game's elements, offering insights into the creative process behind Pac-Man's development. From whimsical character designs to dynamic maze layouts, concept art captures the essence of Pac-Man's playful and engaging world, inspiring players to embark on a timeless gaming adventure.
 
