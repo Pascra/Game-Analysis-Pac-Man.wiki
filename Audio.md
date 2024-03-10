@@ -1,4 +1,4 @@
-# Audio:
+
 ## Game music:
 ### Main Theme:
    - The main theme of Pac-Man is the iconic tune that plays during gameplay, setting the tone for the entire experience.
