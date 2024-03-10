@@ -2,8 +2,23 @@
 
 ## Narrative:
 Pac-Man's narrative structure is distinct from traditional storytelling, given its nature as an arcade game focused on scoring points. However, the game incorporates narrative elements through its gameplay mechanics. Players control Pac-Man as he navigates maze-like levels, consuming pellets while avoiding ghosts. The pursuit of high scores drives player actions, creating a sense of challenge and accomplishment. Visual and audio cues immerse players in Pac-Man's world, while gameplay progression reflects a journey of skill development and mastery. Despite its unconventional narrative, Pac-Man offers a rich and immersive gaming experience characterized by its timeless appeal and engaging gameplay.
-Analysis levels:
+## Analysis levels:
 In Pac-Man, the levels, also known as boards or mazes, play a crucial role in shaping the gameplay experience. Each level presents a unique layout of pellets, power pellets, fruit, and enemies, challenging players to navigate the maze while maximizing their score and avoiding ghosts.
+### Text sprites
+![73388](https://github.com/Pascra/Game-Analysis-Pac-Man/assets/160216424/6a94c011-17e6-45dc-a79f-a6933a2dcf9b)
+
+### Maze parts
+![73389](https://github.com/Pascra/Game-Analysis-Pac-Man/assets/160216424/15b1a5c9-3f40-4ed0-aad1-539736d2c5ab)
+
+### General sprites
+![52631](https://github.com/Pascra/Game-Analysis-Pac-Man/assets/160216424/213ba7f3-78a6-416f-b879-fa20c030fda3)
+
+### Attract Mode & HUD Assets
+![113279](https://github.com/Pascra/Game-Analysis-Pac-Man/assets/160216424/5737c11c-57fa-4c43-8d2f-48a9287fa887)
+
+### All Assets/Palettes
+![159361](https://github.com/Pascra/Game-Analysis-Pac-Man/assets/160216424/6a59e03b-b840-4894-9f08-9ab677f4055e)
+
 ### Pellets:
    - The primary objective of each level is to consume all the pellets scattered throughout the maze. Regular pellets are worth 10 points each, and there are typically hundreds of them in each level.
    - Consuming all the pellets in a level is necessary to progress to the next stage.
