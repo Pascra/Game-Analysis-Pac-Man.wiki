@@ -8,6 +8,7 @@ Its inception in 1980 set the standard for maze-based gaming, inspiring a pletho
 
 ## Similar Games:
 "Bubble Bobble," released in 1986 by Taito, shares similarities with Pac-Man in its maze-based gameplay and cute character design. Players control Bub and Bob, two bubble-blowing dragons, as they traverse through a series of single-screen levels filled with enemies. The objective is to trap enemies in bubbles and burst them to clear each stage while avoiding hazards and advancing through increasingly challenging levels. Like Pac-Man, Bubble Bobble features simple controls, colorful visuals, and addictive gameplay, making it a beloved classic in its own right.
+![Arcade-Archives-Bubble-Bobble](https://github.com/Pascra/Game-Analysis-Pac-Man/assets/160216424/6226bee1-2ba0-42de-9888-c88417af3402)
 
 "Q*bert," released in 1982 by Gottlieb, is another arcade hit that shares similarities with Pac-Man. In Q*bert, players control the titular character, a creature tasked with changing the color of each cube in a pyramid-shaped structure by hopping on them. The objective is to complete each level while avoiding enemies and obstacles that impede Q*bert's progress. The game's isometric perspective and simple yet challenging gameplay mechanics bear resemblance to Pac-Man's maze traversal and avoidance of enemies. Both games require quick reflexes, strategic thinking, and pattern recognition to succeed, contributing to their enduring popularity among gamers.
 
