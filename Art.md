@@ -12,6 +12,7 @@ All sprite sheets for "Pac-Man" are provided in PNG format with transparency, ad
 Each level in "Pac-Man" features distinctive art and tilesets that contribute to the game's overall atmosphere. The maze layouts are designed with simplicity and clarity in mind, allowing players to navigate them easily while maintaining visual interest. The level art is provided as PNG images, ready to be used in game development projects, and adheres to power of two image resolutions for optimal performance and compatibility.
 
 Level 1 Tileset: [256x256 PNG]
+
 Level 2 Tileset: [256x256 PNG]
 
 These tilesets include all elements necessary to recreate the maze layouts accurately, including walls, pellets, power pellets, and bonus items. The art style remains consistent across levels, ensuring a cohesive visual experience for players as they progress through the game.
