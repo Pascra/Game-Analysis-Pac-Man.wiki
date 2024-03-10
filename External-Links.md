@@ -6,3 +6,44 @@ Links used to gather information for the wiki.
 [https://es.wikipedia.org/wiki/Pac-Man](https://es.wikipedia.org/wiki/Pac-Man)
 
 ## General analysis:
+[https://es.wikipedia.org/wiki/Bubble_Bobble](https://es.wikipedia.org/wiki/Bubble_Bobble)
+
+[https://bubblebobble.fandom.com/wiki/Bubble_Bobble_Wiki](https://bubblebobble.fandom.com/wiki/Bubble_Bobble_Wiki)
+
+[https://videojuegos.fandom.com/es/wiki/Final_Bubble_Bobble](https://videojuegos.fandom.com/es/wiki/Final_Bubble_Bobble)
+
+[https://es.wikipedia.org/wiki/Q*bert](https://es.wikipedia.org/wiki/Q*bert)
+
+[https://qbert.fandom.com/wiki/Q*bert_Wiki](https://qbert.fandom.com/wiki/Q*bert_Wiki)
+
+[https://es.wikipedia.org/wiki/Dig_Dug](https://es.wikipedia.org/wiki/Dig_Dug)
+
+[https://www.nintendo.es/Juegos/NES/Dig-Dug-748864.html](https://www.nintendo.es/Juegos/NES/Dig-Dug-748864.html)
+
+[https://namco.fandom.com/wiki/Dig_Dug](https://namco.fandom.com/wiki/Dig_Dug)
+
+[https://www.thoughtco.com/pac-man-game-1779412](https://www.thoughtco.com/pac-man-game-1779412)
+
+[https://www.walkofmind.com/programming/pie/hardware.htm](https://www.walkofmind.com/programming/pie/hardware.htm)
+
+[https://www.system16.com/hardware.php?id=514](https://www.system16.com/hardware.php?id=514)
+
+[https://pacman.com/en/history/](https://pacman.com/en/history/)
+
+[Bubble Bobble picture](https://www.google.com/search?q=bubble+bobble&tbm=isch&ved=2ahUKEwizsdvY5-qEAxVXTaQEHXNbCJMQ2-cCegQIABAA&oq=bubble+bobble&gs_lp=EgNpbWciDWJ1YmJsZSBib2JibGUyBBAjGCcyBRAAGIAEMgUQABiABDIFEAAYgAQyBRAAGIAEMgUQABiABDIFEAAYgAQyBRAAGIAEMgUQABiABDIFEAAYgARI2AJQAFipAXAAeACQAQCYAUmgAY0BqgEBMrgBA8gBAPgBAYoCC2d3cy13aXotaW1niAYB&sclient=img&ei=DT3uZfP2HNeakdUP87ahmAk&bih=919&biw=1920&rlz=1C1CHBF_esES1021ES1021#imgrc=D90nolfoyp-0CM)
+
+[Q*Bert picture](https://www.google.com/search?sca_esv=5821ba678cbe793b&rlz=1C1CHBF_esES1021ES1021&sxsrf=ACQVn0-THGGBC_xF1m-buktzcBlCAUY11w:1710112077160&q=q*bert&tbm=isch&source=lnms&sa=X&sqi=2&ved=2ahUKEwibk4r35-qEAxUdUqQEHTOJCw8Q0pQJegQIDxAB&biw=1920&bih=919&dpr=1#imgrc=nLCZ-j5g09Hp-M)
+
+[Dig Dug picture](https://www.google.com/search?sca_esv=5821ba678cbe793b&rlz=1C1CHBF_esES1021ES1021&sxsrf=ACQVn0-oADGHynC2IOj7t5z8FaVrUHjBRg:1710112122605&q=dig+dug&tbm=isch&source=lnms&sa=X&sqi=2&ved=2ahUKEwjq-t-M6OqEAxWvRKQEHSGwB-AQ0pQJegQIEhAB&biw=1920&bih=919&dpr=1#imgrc=tCub5H3Fx7iUsM)
+
+## Design:
+
+
+
+
+
+
+
+
+
+
