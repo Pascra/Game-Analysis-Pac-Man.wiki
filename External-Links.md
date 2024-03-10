@@ -39,6 +39,14 @@ Links used to gather information for the wiki.
 ## Design:
 [https://www.spriters-resource.com/arcade/pacman/](https://www.spriters-resource.com/arcade/pacman/)
 
+[https://www.designoriented.net/blog/2015/06/01/201561pac-man-design-hallways-and-turns-level-analysis/](https://www.designoriented.net/blog/2015/06/01/201561pac-man-design-hallways-and-turns-level-analysis/)
+
+[https://www.designoriented.net/blog/2015/06/30/2015630pac-man-design-variables-of-difficulty/](https://www.designoriented.net/blog/2015/06/30/2015630pac-man-design-variables-of-difficulty/)
+
+[https://www.youtube.com/watch?v=iAuPQu5TP_g](https://www.youtube.com/watch?v=iAuPQu5TP_g)
+
+## UI:
+
 
 
 
