@@ -1,4 +1,4 @@
-1. [Home](https://github.com/Pascra/Game-Analysis-Pac-Man/wiki)
+1.[Home](https://github.com/Pascra/Game-Analysis-Pac-Man/wiki)
 
 2.[General Analysis](https://github.com/Pascra/Game-Analysis-Pac-Man/wiki/General-analysis)
 
