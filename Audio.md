@@ -65,6 +65,7 @@ them on reaching a new high score.
 - Pac-Man's movement sound adds to the immersive quality of the gameplay experience, enhancing the sense of engagement and interaction with the game world.
 
 ## Link
-SFX: [https://www.sounds-resource.com/arcade/pacman/sound/10603/](https://www.sounds-resource.com/arcade/pacman/sound/10603/)
+SFX Website: [https://www.sounds-resource.com/arcade/pacman/sound/10603/](https://www.sounds-resource.com/arcade/pacman/sound/10603/)
+SFX DOWNLOAD: [Arcade - Pac-Man - Sound Effects.zip](https://github.com/Pascra/Game-Analysis-Pac-Man/files/14552011/Arcade.-.Pac-Man.-.Sound.Effects.zip)
 
 
