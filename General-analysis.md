@@ -18,7 +18,7 @@ Pac-Man achieved unparalleled success in the gaming industry, becoming a global 
 ## Technical profile:
 Pac-Man, released in 1980, was a pioneering arcade game that captivated audiences with its simple yet addictive gameplay and colorful visuals. From a technical standpoint, Pac-Man operated on hardware typical of its era, featuring custom-made circuit boards designed to run the game smoothly. While specifics regarding the technical profile may vary slightly depending on the arcade cabinet version, the following provides a general overview of Pac-Man's technical specifications.
 
-### ##  Hardware:
+###   Hardware:
    - Central Processing Unit (CPU): Pac-Man utilized a Zilog Z80 microprocessor, a popular choice for many arcade games of the time.
    - Graphics Processing Unit (GPU): Pac-Man's graphics were handled by custom-made hardware specifically designed for rendering sprites and backgrounds on the arcade screen.
    - Memory: The game's memory configuration included ROM (Read-Only Memory) for storing the game code and graphics data, as well as RAM (Random-Access Memory) for temporary storage of game state and variables.
