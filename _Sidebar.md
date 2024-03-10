@@ -1,10 +1,12 @@
-1.[General Analysis](https://github.com/Pascra/Game-Analysis-Pac-Man/wiki/General-analysis)
+1. [Home](https://github.com/Pascra/Game-Analysis-Pac-Man/wiki)
 
-2.[Design](https://github.com/Pascra/Game-Analysis-Pac-Man/wiki/Design)
+2.[General Analysis](https://github.com/Pascra/Game-Analysis-Pac-Man/wiki/General-analysis)
 
-3.[UI](https://github.com/Pascra/Game-Analysis-Pac-Man/wiki/UI)
+3.[Design](https://github.com/Pascra/Game-Analysis-Pac-Man/wiki/Design)
 
-4.[Audio](https://github.com/Pascra/Game-Analysis-Pac-Man/wiki/Audio)
+4.[UI](https://github.com/Pascra/Game-Analysis-Pac-Man/wiki/UI)
 
-5.[Art](https://github.com/Pascra/Game-Analysis-Pac-Man/wiki/Art)
+5.[Audio](https://github.com/Pascra/Game-Analysis-Pac-Man/wiki/Audio)
+
+6.[Art](https://github.com/Pascra/Game-Analysis-Pac-Man/wiki/Art)
 
