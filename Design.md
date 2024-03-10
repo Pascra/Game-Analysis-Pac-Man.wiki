@@ -267,4 +267,4 @@ In Pac-Man, the UI navigation map typically follows a structured order, guiding 
    - Alternatively, players can opt to return to the main menu, where they can access various features and options as described earlier.
 
 ## Link
-Sprites [[:)](https://www.spriters-resource.com/arcade/pacman/)](https://www.spriters-resource.com/arcade/pacman/)
+Sprites [(https://www.spriters-resource.com/arcade/pacman/)](https://www.spriters-resource.com/arcade/pacman/)
