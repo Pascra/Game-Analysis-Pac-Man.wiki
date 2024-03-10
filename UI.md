@@ -1,5 +1,4 @@
-# UI
-
+# UI:
 Pac-Man's user interface is designed to be intuitive and unobtrusive, allowing players to focus on the action without unnecessary distractions. The minimalist UI typically includes a score display, showing the player's current point total, and a lives counter, indicating the number of remaining attempts. This streamlined approach to UI design contributes to the game's accessibility and timeless appeal.
 ## Workflow of menus:
 Pac-Man's menu systems are straightforward and efficient, reflecting the game's focus on fast-paced arcade action. Players are presented with clear options, such as starting a new game, continuing from a previous session, or viewing high scores. Navigation within menus is typically accomplished using directional inputs and a single action button, ensuring a seamless and intuitive user experience.
