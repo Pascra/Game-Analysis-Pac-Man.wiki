@@ -1,6 +1,6 @@
 # General analysis
 
-Genre: 
+## Genre: 
 Pac-Man falls under the maze/puzzle genre, marked by its labyrinthine gameplay and strategic challenges. Players guide Pac-Man through mazes, devouring pellets while avoiding ghosts. 
 
 Its inception in 1980 set the standard for maze-based gaming, inspiring a plethora of titles in its wake. With its emphasis on quick thinking and pattern recognition, Pac-Man remains a timeless classic in the gaming world.
@@ -12,10 +12,32 @@ Its inception in 1980 set the standard for maze-based gaming, inspiring a pletho
 
 "Dig Dug," released by Namco in 1982, is an arcade action game where players control Dig Dug, a miner armed with a pump, as he digs underground tunnels to eliminate enemies. Similar to Pac-Man's maze-based gameplay, players navigate through underground levels, digging through dirt to create pathways while avoiding or defeating enemies. The objective is to eliminate all enemies on each level by either dropping rocks on them or inflating them with Dig Dug's pump until they burst. The game's blend of strategic digging, enemy evasion, and arcade-style action make it reminiscent of Pac-Man's gameplay mechanics, providing players with a challenging and entertaining experience.
 
-## Market:
+## Market positioning:
 Pac-Man achieved unparalleled success in the gaming industry, becoming a global phenomenon upon its release in 1980. It set Guinness World Records for best-selling arcade game, with over 293,000 units sold by 1987. Pac-Man's cultural impact transcended gaming, leading to merchandise, TV shows, and music hits like "Pac-Man Fever." Its iconic status solidified its position as one of the most influential and enduring games in history.
 
 ## Technical profile:
-Pac-Man, released in 1980, was a pioneering arcade game that captivated audiences with its simple yet addictive gameplay and colorful visuals. From a technical standpoint, Pac-Man operated on hardware typical of its era, featuring custom-made circuit boards designed to run the game smoothly. While specifics regarding the technical profile may vary slightly depending on the arcade cabinet version, the following provides a general overview of Pac-Man's technical specifications:
+Pac-Man, released in 1980, was a pioneering arcade game that captivated audiences with its simple yet addictive gameplay and colorful visuals. From a technical standpoint, Pac-Man operated on hardware typical of its era, featuring custom-made circuit boards designed to run the game smoothly. While specifics regarding the technical profile may vary slightly depending on the arcade cabinet version, the following provides a general overview of Pac-Man's technical specifications.
+
+### ##  Hardware:
+   - Central Processing Unit (CPU): Pac-Man utilized a Zilog Z80 microprocessor, a popular choice for many arcade games of the time.
+   - Graphics Processing Unit (GPU): Pac-Man's graphics were handled by custom-made hardware specifically designed for rendering sprites and backgrounds on the arcade screen.
+   - Memory: The game's memory configuration included ROM (Read-Only Memory) for storing the game code and graphics data, as well as RAM (Random-Access Memory) for temporary storage of game state and variables.
+   - Sound: Pac-Man featured dedicated hardware for generating sound effects and music, enhancing the player's experience.
+Original Resolution:
+   - Pac-Man's original resolution was 224x288 pixels, displayed on a vertically oriented monitor in classic arcade cabinets. The aspect ratio was approximately 3:4, typical for arcade games of the time.
+
+### Original Resolution:
+   - Pac-Man's original resolution was 224x288 pixels, displayed on a vertically oriented monitor in classic arcade cabinets. The aspect ratio was approximately 3:4, typical for arcade games of the time.
+### Frames Per Second (FPS):
+   - Pac-Man operated at a consistent frame rate of 60 frames per second (FPS) on most arcade cabinets. This smooth frame rate contributed to the game's fluid gameplay and responsive controls.
+### Audio:
+   - Pac-Man featured distinctive audio effects, including sound cues for movement, eating pellets, and interacting with ghosts. The game's sound design played a crucial role in immersing players in the vibrant, arcade environment.
+### Display:
+   - Pac-Man's visuals were displayed on a CRT (Cathode Ray Tube) monitor, common in arcade cabinets of the era. The colorful sprites and mazes were rendered with vibrant colors and sharp detail, enhancing the game's visual appeal.
+
+
+
+
+
 
 
