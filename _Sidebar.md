@@ -10,3 +10,5 @@
 
 6.[Art](https://github.com/Pascra/Game-Analysis-Pac-Man/wiki/Art)
 
+7. [External Links](https://github.com/Pascra/Game-Analysis-Pac-Man/wiki/External-Links)
+
