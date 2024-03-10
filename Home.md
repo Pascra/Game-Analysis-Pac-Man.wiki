@@ -32,4 +32,5 @@ Roger Miralles Pellicero
 - [UI](https://github.com/Pascra/Game-Analysis-Pac-Man/wiki/UI)
 - [Audio](https://github.com/Pascra/Game-Analysis-Pac-Man/wiki/Audio)
 - [Art](https://github.com/Pascra/Game-Analysis-Pac-Man/wiki/Art)
+- [External Links](https://github.com/Pascra/Game-Analysis-Pac-Man/wiki/External-Links)
 
