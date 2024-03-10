@@ -67,7 +67,7 @@ Pac-Man, released in 1980, was a pioneering arcade game that captivated audience
 ## History:
 Pac-Man's journey into gaming history is deeply intertwined with [Namco](https://en.wikipedia.org/wiki/Namco), the Japanese video game hardware and software producer founded on June 1, 1955, originally as Nakamura Manufacturing. The company's transition to Namco occurred in 1977 when it shifted its focus to the burgeoning arcade industry.
 
-Under the leadership of Masaya Nakamura, Namco quickly rose to prominence as a leading force in the gaming industry. Pac-Man, conceived by Toru Iwatani and released in 1980, was one of Namco's most iconic creations, becoming an instant sensation upon its debut.
+Under the leadership of [Masaya Nakamura](https://en.wikipedia.org/wiki/Masaya_Nakamura_(businessman)), Namco quickly rose to prominence as a leading force in the gaming industry. Pac-Man, conceived by Toru Iwatani and released in 1980, was one of Namco's most iconic creations, becoming an instant sensation upon its debut.
 
 Pac-Man's international success was facilitated by Namco's strategic partnership with Midway Games, who brought the game to American audiences under the now-famous Pac-Man name. This collaboration propelled Pac-Man to unprecedented heights of popularity, solidifying its status as a cultural phenomenon.
 
