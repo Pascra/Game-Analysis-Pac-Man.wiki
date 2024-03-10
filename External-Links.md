@@ -37,6 +37,8 @@ Links used to gather information for the wiki.
 [Dig Dug picture](https://www.google.com/search?sca_esv=5821ba678cbe793b&rlz=1C1CHBF_esES1021ES1021&sxsrf=ACQVn0-oADGHynC2IOj7t5z8FaVrUHjBRg:1710112122605&q=dig+dug&tbm=isch&source=lnms&sa=X&sqi=2&ved=2ahUKEwjq-t-M6OqEAxWvRKQEHSGwB-AQ0pQJegQIEhAB&biw=1920&bih=919&dpr=1#imgrc=tCub5H3Fx7iUsM)
 
 ## Design:
+[https://www.spriters-resource.com/arcade/pacman/](https://www.spriters-resource.com/arcade/pacman/)
+
 
 
 
