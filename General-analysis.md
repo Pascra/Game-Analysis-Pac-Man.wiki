@@ -65,7 +65,7 @@ Pac-Man, released in 1980, was a pioneering arcade game that captivated audience
 - The dimensions of a standard Pac-Man arcade cabinet varied depending on the manufacturer and model but typically measured around 70 inches in height, 33 inches in width, and 31 inches in depth.
 
 ## History:
-Pac-Man's journey into gaming history is deeply intertwined with Namco, the Japanese video game hardware and software producer founded on June 1, 1955, originally as Nakamura Manufacturing. The company's transition to Namco occurred in 1977 when it shifted its focus to the burgeoning arcade industry.
+Pac-Man's journey into gaming history is deeply intertwined with [Namco](https://en.wikipedia.org/wiki/Namco), the Japanese video game hardware and software producer founded on June 1, 1955, originally as Nakamura Manufacturing. The company's transition to Namco occurred in 1977 when it shifted its focus to the burgeoning arcade industry.
 
 Under the leadership of Masaya Nakamura, Namco quickly rose to prominence as a leading force in the gaming industry. Pac-Man, conceived by Toru Iwatani and released in 1980, was one of Namco's most iconic creations, becoming an instant sensation upon its debut.
 
