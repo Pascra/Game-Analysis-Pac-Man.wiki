@@ -1,4 +1,4 @@
-# Design:
+
 
 ## Narrative:
 Pac-Man's narrative structure is distinct from traditional storytelling, given its nature as an arcade game focused on scoring points. However, the game incorporates narrative elements through its gameplay mechanics. Players control Pac-Man as he navigates maze-like levels, consuming pellets while avoiding ghosts. The pursuit of high scores drives player actions, creating a sense of challenge and accomplishment. Visual and audio cues immerse players in Pac-Man's world, while gameplay progression reflects a journey of skill development and mastery. Despite its unconventional narrative, Pac-Man offers a rich and immersive gaming experience characterized by its timeless appeal and engaging gameplay.
