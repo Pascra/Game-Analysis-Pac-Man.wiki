@@ -266,4 +266,5 @@ In Pac-Man, the UI navigation map typically follows a structured order, guiding 
    - If players choose to continue playing after encountering the "Game Over" screen, they restart the game with a fresh set of lives.
    - Alternatively, players can opt to return to the main menu, where they can access various features and options as described earlier.
 
-Sprites [:)](https://www.spriters-resource.com/arcade/pacman/)
+## Link
+Sprites [[:)](https://www.spriters-resource.com/arcade/pacman/)](https://www.spriters-resource.com/arcade/pacman/)
