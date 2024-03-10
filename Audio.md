@@ -53,8 +53,7 @@
    - Description: A ticking or beeping sound effect, gradually increasing in urgency, to indicate that time is running out and encourage players to collect as many bonus items as possible before time expires.
 
 ### High Score Achievement:
-    - Moment: When a player achieves a high score.
-    - Description: A celebratory sound effect, such as a trumpet fanfare or cascading chimes, to acknowledge the player's achievement and congratulate them on reaching a new high score.
+    ff
 
 ### Pac-Man Movement:
     - Moment: Continuous while Pac-Man is moving through the maze.
