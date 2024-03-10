@@ -18,6 +18,9 @@ In Pac-Man, the levels, also known as boards or mazes, play a crucial role in sh
 
 ### All Assets/Palettes
 ![159361](https://github.com/Pascra/Game-Analysis-Pac-Man/assets/160216424/6a59e03b-b840-4894-9f08-9ab677f4055e)
+### Carpeta
+[Arcade_-_Pac-Man_-_Sound_Effects.zip](https://github.com/Pascra/Game-Analysis-Pac-Man/files/14551879/Arcade_-_Pac-Man_-_Sound_Effects.zip)
+
 
 ### Pellets:
    - The primary objective of each level is to consume all the pellets scattered throughout the maze. Regular pellets are worth 10 points each, and there are typically hundreds of them in each level.
