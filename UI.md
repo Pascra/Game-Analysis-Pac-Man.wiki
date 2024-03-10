@@ -1,4 +1,4 @@
-# UI:
+
 ## Game Workflow:
 Start and main menu:
 In Pac-Man, the user interface (UI) and game workflow are designed to be intuitive and easy to navigate, enhancing the overall player experience. Let's explore the start and main menu images and how they function:
