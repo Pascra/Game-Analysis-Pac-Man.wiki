@@ -136,7 +136,7 @@ In Pac-Man, the UI navigation map typically follows a structured order, guiding 
 
 ##  UI Navigation Map:
 
- ### ## Start Screen:
+ ###  Start Screen:
    - Players begin their journey at the start screen, which serves as the entry point to the game.
    - Options on the start screen may include starting the game, accessing settings, viewing high scores, or exiting to the main menu.
 
